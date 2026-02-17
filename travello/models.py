@@ -1,18 +1,9 @@
 from django.db import models
 
 # Create your models here.
-class Destination():
-    id: int
-    name: str
-    image: str
-    desc: str
-    price: int
-    offer: bool
-    
-    def __init__(self, id, name, desc, image, price, offer):
-        self.id = id
-        self.name = name
-        self.image = image
-        self.desc = desc
-        self.price = price
-        self.offer = offer
+class Destination(models.Model):
+    name = models.CharField(max_length=100)
+    img = models.ImageField(upload_to='pics')
+    desc = models.TextField()
+    price = models.IntegerField()
+    offer = models.BooleanField(default=False)

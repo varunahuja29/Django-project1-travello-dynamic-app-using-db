@@ -28,3 +28,21 @@ YouTube Video/Playlist for reference: https://www.youtube.com/watch?v=SIyxjRJ8VN
     1. Stop the server
     2. Execute command: python manage.py migrate
     3. Run server again: python manage.py runserver
+
+7. Explore features:
+    1. Register
+    2. Login
+    3. Logout
+    4. Popular destinations are shown for only logged in user.
+    Maine is the only detination for which a destinations page is created, named maine.html, to display when user clicks on the Maine destination link.
+_______________________________________________________________________
+
+#Django commads used during building the app:
+1. Create new app: python manage.py startapp travello
+2. Run the server: python manage.py runserver
+3. Collect static files: python manage.py collectstatic
+4. Create migration file for converting class into db table: python manage.py makemigrations
+5. Do the actual migration: python manage.py sqlmigrate travello 0001.
+	Here 0001 is the migration file number created in the migrations folder.
+6. To view all commands provided by manage.py: python manage.py help
+7. Create super user to use Django admin console : python manage.py createsuperuser
